@@ -1,0 +1,8 @@
+*.db
+*.db-journal
+*.db-wal
+__pycache__/
+*.log
+*.out
+items.json
+items.csv

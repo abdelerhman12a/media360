@@ -1,0 +1,62 @@
+{
+ "disclosure": "handcrafted synthetic/adversarial v0, not field data",
+ "classification_cases": 30,
+ "topic_accuracy": 0.933,
+ "sentiment_accuracy": 0.967,
+ "flag_accuracy": 1.0,
+ "verification_cases": 6,
+ "verification_guard_accuracy": 0.833,
+ "errors": [
+  {
+   "text": "el darayeb zadet w el as3ar nar",
+   "expected": [
+    "ضرائب",
+    "negative",
+    false
+   ],
+   "got": [
+    [
+     "ضرائب",
+     "دعم وأسعار"
+    ],
+    "neutral",
+    false
+   ]
+  },
+  {
+   "text": "زيتون سيناء يصدر للخارج",
+   "expected": [
+    "تجارة وسياحة",
+    "neutral",
+    false
+   ],
+   "got": [
+    [],
+    "neutral",
+    false
+   ]
+  },
+  {
+   "text": "عدم استقرار أسعار الصرف",
+   "expected": [
+    "عملة وتضخم",
+    "negative",
+    false
+   ],
+   "got": [
+    [
+     "دعم وأسعار"
+    ],
+    "negative",
+    false
+   ]
+  }
+ ],
+ "verification_errors": [
+  {
+   "claim": "الضرايب هتزيد ٢٠٪",
+   "evidence": "الضرائب تزيد 20%",
+   "verdict": "insufficient_evidence"
+  }
+ ]
+}

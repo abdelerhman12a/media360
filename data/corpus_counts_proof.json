@@ -1,0 +1,21 @@
+{
+ "generated": "2026-12-13",
+ "corpus_total": 10890679,
+ "by_tier": {
+  "A": 6428920,
+  "B": 4361931,
+  "C": 99828
+ },
+ "by_relevance": {
+  "arab_finance_media": 3448993,
+  "egypt_finance_media": 895554,
+  "general": 561480,
+  "general_text": 4319043,
+  "global_finance_media": 616303,
+  "research_egypt": 26457,
+  "research_finance_media": 961801,
+  "research_general": 61048
+ },
+ "db_bytes": 7970820096,
+ "note": "Counts queried live from media360.db corpus table at packaging time. Entry = title+date+source+URL metadata, not full text."
+}

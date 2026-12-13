@@ -1,0 +1,80 @@
+{
+ "total": 10890679,
+ "tier": {
+  "A": 6428920,
+  "B": 4361931,
+  "C": 99828
+ },
+ "relevance": {
+  "arab_finance_media": 3448993,
+  "egypt_finance_media": 895554,
+  "global_finance_media": 616303,
+  "general": 561480,
+  "research_finance_media": 961801,
+  "research_egypt": 26457,
+  "research_general": 61048,
+  "general_text": 4319043
+ },
+ "tier_relevance": {
+  "A|arab_finance_media": 383125,
+  "A|egypt_finance_media": 425300,
+  "B|arab_finance_media": 2967078,
+  "B|egypt_finance_media": 469216,
+  "C|arab_finance_media": 98790,
+  "C|egypt_finance_media": 1038,
+  "A|global_finance_media": 243183,
+  "B|global_finance_media": 373120,
+  "B|general": 552517,
+  "A|general": 8963,
+  "A|research_finance_media": 961801,
+  "A|research_egypt": 26457,
+  "A|research_general": 61048,
+  "A|general_text": 4319043
+ },
+ "source_type": {
+  "rss_live": 22,
+  "wordpress_api": 692493,
+  "sitemap_archive": 4538104,
+  "google_news_rss": 5990,
+  "gdelt_doc": 250,
+  "wayback_official_snapshot": 99828,
+  "crossref_research": 590509,
+  "ia_texts": 4730160,
+  "europepmc_research": 42866,
+  "s2_research": 4814,
+  "gdelt_gkg": 185641,
+  "commoncrawl_index": 2
+ },
+ "distinct_sources": 60943,
+ "range": [
+  "2000-01-01",
+  "2026-12-31"
+ ],
+ "egypt_in_title": 198956,
+ "since_2024": 2248510,
+ "samples": {
+  "A": [
+   "2026-12-13",
+   "النهار",
+   "اتفاق لتمهيد الطريق أمام التحقق من عدم انتشار الأسلحة البيولوجية",
+   "https://www.annahar.com/lifestyle/around-the-world/374922/اتفاق-لتمهيد-الطريق-أمام-التحقق-من-عدم-انتشار-الأسلحة-البيولوجية"
+  ],
+  "B": [
+   "2016-11-29",
+   "أموال الغد",
+   "أشرف العربى الحكومة تدرس آليات تعويض ا",
+   "https://amwalalghad.com/2016/11/29/%d8%a3%d8%b4%d8%b1%d9%81-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%89-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a2%d9%84%d9%8a%d8%a7%d8%aa-%d8%aa%d8%b9%d9%88%d9%8a%d8%b6-%d8%a7/"
+  ],
+  "C": [
+   "2022-10-26",
+   "mof.gov.eg",
+   "&usg=AOvVaw3hwP8dgodc BBSiyh8sZ7f",
+   "https://www.mof.gov.eg/&usg=AOvVaw3hwP8dgodc_BBSiyh8sZ7f"
+  ]
+ },
+ "scan_sec": 48.0,
+ "db_bytes": 7970820096,
+ "page_count": 1946001,
+ "freelist": 799845,
+ "page_size": 4096
+}

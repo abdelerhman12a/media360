@@ -1,0 +1,19 @@
+{
+ "ingest": {
+  "sources": 324,
+  "ok": 243,
+  "failed": 81,
+  "raw_items": 19862,
+  "new_items": 17324,
+  "dup_items": 2538,
+  "runtime_s": 33.5,
+  "dedup_rate": 0.128
+ },
+ "evidence_seeded": 143,
+ "verify": {
+  "checked": 200,
+  "supported": 21,
+  "insufficient": 179
+ },
+ "drafts": 20
+}

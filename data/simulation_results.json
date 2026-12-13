@@ -1,0 +1,158 @@
+{
+ "generated": "retrospective simulation; synthetic items labeled per event",
+ "events": [
+  {
+   "event_id": "teacher_flood_2026",
+   "title": "فيض تظلمات الدفعة الخامسة على منشورات وزارة المالية (نوفمبر ٢٠٢٦)",
+   "items_total": 2853,
+   "items_documented": 3,
+   "items_synthetic": 2850,
+   "flagged": 9,
+   "clusters_min3": 10,
+   "items_in_clusters": 2850,
+   "largest_cluster": 590,
+   "cluster_share_pct": 99.89,
+   "questions_extracted": 596,
+   "peak_items_per_hour": 161,
+   "time_to_first_seen_min": 20.7,
+   "time_to_first_flag_min": 560.7,
+   "time_to_cluster_detect_min": 42.4,
+   "cluster_size_at_detect": 12,
+   "verify_moments": {
+    "at_first_flag": "insufficient_evidence"
+   },
+   "official_response_ts": null,
+   "actual_response_lag_min": null,
+   "simulated_draft_approved_lag_min": 595.7,
+   "assumptions": {
+    "poll_min": 15,
+    "draft_min": 5,
+    "approval_min_assumed": 30
+   }
+  },
+  {
+   "event_id": "devaluation_rumor_2024",
+   "title": "شائعة تعويم جديد من تصريح قديم لصندوق النقد (أكتوبر-نوفمبر ٢٠٢٤)",
+   "items_total": 603,
+   "items_documented": 3,
+   "items_synthetic": 600,
+   "flagged": 151,
+   "clusters_min3": 4,
+   "items_in_clusters": 600,
+   "largest_cluster": 162,
+   "cluster_share_pct": 99.5,
+   "questions_extracted": 0,
+   "peak_items_per_hour": 16,
+   "time_to_first_seen_min": 15.0,
+   "time_to_first_flag_min": 46.8,
+   "time_to_cluster_detect_min": 349.3,
+   "cluster_size_at_detect": 16,
+   "verify_moments": {
+    "at_first_flag": "insufficient_evidence",
+    "just_before_official": "insufficient_evidence",
+    "after_official": "insufficient_evidence"
+   },
+   "official_response_ts": "2024-10-23T17:50:00",
+   "actual_response_lag_min": 4906.7,
+   "simulated_draft_approved_lag_min": 81.8,
+   "assumptions": {
+    "poll_min": 15,
+    "draft_min": 5,
+    "approval_min_assumed": 30
+   }
+  },
+  {
+   "event_id": "bread_ration_2024",
+   "title": "شائعة تقليص حصة الخبز المدعم بعد رفع السعر الحقيقي (٢٩-٣١ مايو ٢٠٢٤)",
+   "items_total": 863,
+   "items_documented": 3,
+   "items_synthetic": 860,
+   "flagged": 209,
+   "clusters_min3": 7,
+   "items_in_clusters": 860,
+   "largest_cluster": 221,
+   "cluster_share_pct": 99.65,
+   "questions_extracted": 60,
+   "peak_items_per_hour": 46,
+   "time_to_first_seen_min": 15.0,
+   "time_to_first_flag_min": 137.2,
+   "time_to_cluster_detect_min": 230.1,
+   "cluster_size_at_detect": 15,
+   "verify_moments": {
+    "at_first_flag": "insufficient_evidence",
+    "just_before_official": "insufficient_evidence",
+    "after_official": "contradicted_or_needs_review"
+   },
+   "official_response_ts": "2024-05-31T15:14:00",
+   "actual_response_lag_min": 2834.0,
+   "simulated_draft_approved_lag_min": 172.2,
+   "assumptions": {
+    "poll_min": 15,
+    "draft_min": 5,
+    "approval_min_assumed": 30
+   }
+  },
+  {
+   "event_id": "suez_audio_2024",
+   "title": "مقطع صوتي مفبرك بيع قناة السويس بتريليون دولار (١٣ يوليو ٢٠٢٤)",
+   "items_total": 502,
+   "items_documented": 2,
+   "items_synthetic": 500,
+   "flagged": 165,
+   "clusters_min3": 3,
+   "items_in_clusters": 500,
+   "largest_cluster": 171,
+   "cluster_share_pct": 99.6,
+   "questions_extracted": 0,
+   "peak_items_per_hour": 74,
+   "time_to_first_seen_min": 15.0,
+   "time_to_first_flag_min": 16.5,
+   "time_to_cluster_detect_min": 70.8,
+   "cluster_size_at_detect": 20,
+   "verify_moments": {
+    "at_first_flag": "insufficient_evidence",
+    "just_before_official": "insufficient_evidence",
+    "after_official": "insufficient_evidence"
+   },
+   "official_response_ts": "2024-07-13T13:36:00",
+   "actual_response_lag_min": 1055.6,
+   "simulated_draft_approved_lag_min": 51.5,
+   "assumptions": {
+    "poll_min": 15,
+    "draft_min": 5,
+    "approval_min_assumed": 30
+   }
+  },
+  {
+   "event_id": "vat_rumor_2025",
+   "title": "شائعة زيادة ضريبة القيمة المضافة وإلغاء إعفاءات الغذاء (مايو ٢٠٢٥)",
+   "items_total": 442,
+   "items_documented": 2,
+   "items_synthetic": 440,
+   "flagged": 310,
+   "clusters_min3": 7,
+   "items_in_clusters": 440,
+   "largest_cluster": 105,
+   "cluster_share_pct": 99.55,
+   "questions_extracted": 40,
+   "peak_items_per_hour": 15,
+   "time_to_first_seen_min": 15.0,
+   "time_to_first_flag_min": 15.0,
+   "time_to_cluster_detect_min": 551.7,
+   "cluster_size_at_detect": 18,
+   "verify_moments": {
+    "at_first_flag": "official_text_overlap_found",
+    "just_before_official": "official_text_overlap_found",
+    "after_official": "contradicted_or_needs_review"
+   },
+   "official_response_ts": "2025-05-20T12:51:00",
+   "actual_response_lag_min": 4608.7,
+   "simulated_draft_approved_lag_min": 50.0,
+   "assumptions": {
+    "poll_min": 15,
+    "draft_min": 5,
+    "approval_min_assumed": 30
+   }
+  }
+ ]
+}
